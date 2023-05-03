@@ -1,0 +1,1 @@
+**El primer avión propiamente dicho de la historia fue invención del ingeniero francés Clément Ader (1841-1925), con el cual logró despegar y volar 50 metros en 1890. La hazaña se repitió en 1892 y 1897, con nuevos diseños, a bordo del último de los cuales logró un vuelo de 300 metros de longitud.**
