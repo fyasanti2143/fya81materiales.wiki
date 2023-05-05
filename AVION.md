@@ -1,0 +1,1 @@
+**Un avión es un vehículo, provisto de alas y uno o varios motores, capaz de desplazarse por el aire. La palabra aeronave (nave del aire) comúnmente también se utiliza para denominar a los aviones, aunque en realidad puede referirse también a otro tipo de vehículos, como los helicópteros, por ejemplo.**
