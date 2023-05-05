@@ -5,7 +5,7 @@
 
 **R/:El Wright Flyer pesaba 341 kilogramos, incluido el piloto. Tenía 6,4 metros de largo con una envergadura de 12,3 metros.**
 
-**¿Cuáles son las partes principales de un avión? **
+¿Cuáles son las partes principales de un avión? 
 
 **R/:La estructura de un avión se considera generalmente compuesta de cinco partes principales: el fuselaje, las alas, los estabilizadores, las superficies de mandos de vuelo y el tren de aterrizaje.**
 
