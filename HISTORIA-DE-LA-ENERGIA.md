@@ -1,0 +1,3 @@
+**¿que es energía?**
+
+**R/:El término energía tiene diversas acepciones y definiciones, relacionadas con la idea de una capacidad para obrar, surgir, transformar o poner en movimiento. En física, energía se define como la capacidad para realizar un trabajo.​ En tecnología y economía, «energía» se refiere a un recurso natural también puede definirse como la capacidad y fuerza para actuar física o mental mente.**
