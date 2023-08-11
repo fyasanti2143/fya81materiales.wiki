@@ -10,8 +10,8 @@
 
             **Profesores:**             
               
-             *Juan Pérez*
-             *Reinalda Castaño*
+             **Juan Pérez**
+            ** Reinalda Castaño**
 
 [HISTORIA DEL AVION](BANDAS-ELASTICAS)
 
