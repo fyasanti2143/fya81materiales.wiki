@@ -1,5 +1,5 @@
 # *Proyecto de tecnología*
-**Santiago Lora Salas:coordinador del grupo**
+**Santiago Lora Salas:Coordinador del grupo**
 
 **I.E FE Y ALEGRIA AURES**
 
