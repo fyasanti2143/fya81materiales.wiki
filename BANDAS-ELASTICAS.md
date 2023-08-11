@@ -1,3 +1,3 @@
-**El primer avión propiamente dicho de la historia fue invención del ingeniero francés Clément Ader (1841-1925), con el cual logró despegar y volar 50 metros en 1890. La hazaña se repitió en 1892 y 1897, con nuevos diseños, a bordo del último de los cuales logró un vuelo de 300 metros de longitud.**
+**El primer avión propiamente dicho de la historia fue invención del ingeniero francés Clément Ader (1841-1925), con el cual logró despegar y volar 50 metros en 1890. La hazaña Se repitió en 1892 y 1897, con nuevos diseños, a bordo del último de los cuales logró un vuelo de 300 metros de longitud.**
 
 **Orville Wright. El hombre realizó su sueño de volar hace más de 100 años, en 1903. El 22 de mayo de 1906, los Estados Unidos de América concedieron la patente N.º 821.393 a la máquina voladora de Wilber y Orville Wright. Se trataba de una invención que iba a cambiar el mundo.**
