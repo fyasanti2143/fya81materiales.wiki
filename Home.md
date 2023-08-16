@@ -6,12 +6,12 @@
 ![](https://github.com/fyasanti2143/fya81materiales/blob/main/avion%20de%20bandas%20elasticas.jpg)
 
 # Aplicación de conceptos de materiales
+ **Profesores:** 
+            
+ **Juan Pérez**
 
 
-            **Profesores:**             
-              
-             **Juan Pérez**
-            ** Reinalda Castaño**
+ **Reinalda Castaño**
 
 [HISTORIA DEL AVION](BANDAS-ELASTICAS)
 
